@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Feliz 2027 | UltraVet JP</title>
+  <meta name="description" content="Uma mensagem de ano novo da UltraVet JP para tutores, clínicas e colegas veterinários." />
+  <meta property="og:title" content="Feliz 2027 | UltraVet JP" />
+  <meta property="og:description" content="Ei! Temos uma mensagem pra você." />
+  <meta property="og:url" content="https://www.ultravetjp.com.br/2027" />
+  <meta property="og:image" content="https://www.ultravetjp.com.br/img/2027/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="theme-color" content="#12332B" />
+  <link rel="icon" href="favicon.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&family=Caveat+Brush&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --pinho: #1f4742; --monitor: #12332b; --papel: #fff7e8;
+      --laranja: #f98a45; --vermelho: #c8321f; --vermelho-hover: #b82e1c; --tinta: #1a2620;
+      --mao: "Caveat Brush", "Comic Sans MS", cursive;
+    }
+    * { box-sizing: border-box; margin: 0; }
+    [hidden] { display: none !important; }
+    html, body { height: 100%; }
+    body {
+      font-family: "Atkinson Hyperlegible Next", system-ui, sans-serif;
+      color: var(--tinta); background: var(--monitor);
+      overflow-x: hidden;
+    }
+    main { min-height: 100svh; display: grid; place-items: center; }
+    button { font: inherit; cursor: pointer; }
+    :focus-visible { outline: 3px solid var(--vermelho); outline-offset: 4px; }
+
+    .historia {
+      position: relative; overflow: hidden; background: var(--laranja);
+      height: min(100svh, 900px); aspect-ratio: 9 / 16; max-width: 100vw;
+    }
+    .progresso { position: absolute; inset: 12px 12px auto; z-index: 3; display: flex; gap: 6px; }
+    .progresso span { flex: 1; height: 4px; border-radius: 2px; background: rgba(255, 247, 232, .4); }
+    .progresso span.feito { background: var(--papel); }
+    .autor {
+      position: absolute; top: 26px; left: 12px; z-index: 3; display: flex; align-items: center; gap: .5rem;
+      padding: 4px 12px 4px 4px; border-radius: 999px; background: rgba(18, 51, 43, .85); color: var(--papel); font-size: .9rem; font-weight: 700;
+    }
+    .autor img { width: 30px; height: 30px; padding: 3px; border-radius: 50%; background: var(--papel); }
+    .passo { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; padding: 0; background: none; color: inherit; }
+    .passo > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .passo__dica {
+      position: absolute; left: 50%; bottom: max(.75rem, env(safe-area-inset-bottom)); transform: translateX(-50%);
+      padding: .55rem 1.1rem; border-radius: 999px; background: var(--monitor); color: var(--papel);
+      font-size: .95rem; font-weight: 700; white-space: nowrap;
+    }
+    .passo--mensagem { display: grid; place-items: center; padding: 3.5rem 1.25rem 2rem; }
+    .cartao {
+      position: relative; width: min(100%, 400px); padding: 2.4rem 1.6rem 2rem; background: var(--papel);
+      transform: rotate(-1.5deg); filter: drop-shadow(0 14px 22px rgba(120, 50, 10, .3));
+      clip-path: polygon(0.0% 0.8%, 2.9% 0.4%, 5.9% 1.7%, 8.8% 0.2%, 11.8% 1.4%, 14.7% 1.0%, 17.6% 0.2%, 20.6% 1.3%, 23.5% 0.1%, 26.5% 1.1%, 29.4% 0.2%, 32.4% 0.2%, 35.3% 1.1%, 38.2% 2.1%, 41.2% 0.3%, 44.1% 0.6%, 47.1% 1.6%, 50.0% 2.5%, 52.9% 1.5%, 55.9% 1.0%, 58.8% 2.5%, 61.8% 0.1%, 64.7% 2.2%, 67.6% 0.8%, 70.6% 0.4%, 73.5% 0.3%, 76.5% 0.8%, 79.4% 2.1%, 82.4% 0.5%, 85.3% 1.5%, 88.2% 1.7%, 91.2% 1.0%, 94.1% 1.4%, 97.1% 0.2%, 100.0% 0.2%, 100.0% 99.5%, 97.1% 98.2%, 94.1% 98.9%, 91.2% 99.2%, 88.2% 98.5%, 85.3% 98.8%, 82.4% 99.2%, 79.4% 97.9%, 76.5% 98.2%, 73.5% 99.4%, 70.6% 98.5%, 67.6% 98.6%, 64.7% 97.7%, 61.8% 98.1%, 58.8% 99.3%, 55.9% 97.5%, 52.9% 99.7%, 50.0% 98.9%, 47.1% 98.0%, 44.1% 99.6%, 41.2% 98.7%, 38.2% 99.9%, 35.3% 98.3%, 32.4% 98.0%, 29.4% 98.5%, 26.5% 97.7%, 23.5% 99.2%, 20.6% 98.2%, 17.6% 98.5%, 14.7% 98.5%, 11.8% 98.8%, 8.8% 97.8%, 5.9% 97.5%, 2.9% 98.8%, 0.0% 98.3%);
+    }
+    .cartao__para { font-size: .95rem; color: #4d5f56; }
+    .cartao h2 { margin: .4rem 0 1rem; font: 400 clamp(2.3rem, 10vw, 2.9rem)/1 var(--mao); color: var(--vermelho); outline: none; }
+    .cartao p { line-height: 1.55; }
+    .cartao__assinatura { margin-top: 1.1rem; font: 400 1.5rem/1 var(--mao); color: var(--pinho); }
+    .cartao__logo { display: block; width: 92px; height: auto; margin-top: .5rem; }
+    .cartao__acoes { margin-top: 1.6rem; display: grid; gap: .9rem; justify-items: start; }
+    .de-novo { border: 0; padding: 0; background: none; color: var(--pinho); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+    .rabisco { position: absolute; width: 72px; height: 40px; pointer-events: none; }
+    .rabisco--a { top: 7%; right: 8%; transform: rotate(14deg); }
+    .rabisco--b { bottom: 6%; left: 7%; transform: rotate(-10deg); }
+
+    @media (min-width: 700px) {
+      .historia { border-radius: 20px; box-shadow: 0 30px 60px rgba(0, 0, 0, .35); }
+      main { padding: 2rem 0; }
+      .historia { height: min(calc(100svh - 4rem), 900px); }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .passo:not([hidden]) > img { animation: entrar .6s cubic-bezier(.2, .8, .2, 1) both; }
+      .passo__dica { animation: balancar 2s ease-in-out .8s infinite; }
+      .passo--mensagem:not([hidden]) .cartao { animation: cair .7s cubic-bezier(.2, .9, .3, 1.2) both; }
+      .passo--mensagem:not([hidden]) .rabisco path { stroke-dasharray: 160; animation: desenhar 1s ease .6s both; }
+    }
+    @keyframes entrar { from { opacity: 0; transform: scale(.94) rotate(-2deg); } }
+    @keyframes balancar { 0%, 100% { transform: translateX(-50%); } 50% { transform: translateX(-50%) translateY(-5px); } }
+    @keyframes cair { from { opacity: 0; transform: translateY(-40px) rotate(4deg); } }
+    @keyframes desenhar { from { stroke-dashoffset: 160; } to { stroke-dashoffset: 0; } }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="historia" id="historia" aria-label="Mensagem de ano novo">
+      <div class="progresso" aria-hidden="true"><span class="feito"></span><span></span></div>
+      <p class="autor"><img src="favicon.png" alt="" /> ultravetjp</p>
+      <button class="passo" type="button">
+        <img src="img/2027/gato.jpg" alt="Gato de papel laranja e o texto Feliz 2027" />
+        <span class="passo__dica">Toque para continuar</span>
+      </button>
+      <div class="passo passo--mensagem" hidden>
+        <svg class="rabisco rabisco--a" viewBox="0 0 72 40" aria-hidden="true"><path d="M3 30c10-24 18 10 26-8s14 12 22-6 12 6 18-4" fill="none" stroke="#fff7e8" stroke-width="3" stroke-linecap="round" /></svg>
+        <svg class="rabisco rabisco--b" viewBox="0 0 72 40" aria-hidden="true"><path d="M3 20c6-14 14-14 18 0s12 14 18 0 12-14 18 0 8 8 12 4" fill="none" stroke="#fff7e8" stroke-width="3" stroke-linecap="round" /></svg>
+        <article class="cartao">
+          <p class="cartao__para">Para tutores, clínicas e colegas veterinários</p>
+          <h2 tabindex="-1">Obrigado por 2026!</h2>
+          <p>Cada exame deste ano teve um cão ou um gato que alguém ama, e a confiança de quem indicou a gente. Que 2027 chegue com muita saúde, patas inquietas e rabos abanando.</p>
+          <p class="cartao__assinatura">Com carinho, equipe</p>
+          <img class="cartao__logo" src="img/2027/logo.png" alt="UltraVet JP" width="360" height="288" />
+          <div class="cartao__acoes">
+            <button class="de-novo" type="button" id="de-novo">Ver de novo</button>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    "use strict";
+    {
+      const passos = [...document.querySelectorAll(".passo")];
+      const barras = [...document.querySelectorAll(".progresso span")];
+
+      function mostrar(i, foco = true) {
+        passos.forEach((p, j) => { p.hidden = j !== i; });
+        barras.forEach((b, j) => b.classList.toggle("feito", j <= i));
+        if (foco) (passos[i].matches("button") ? passos[i] : passos[i].querySelector("h2")).focus();
+      }
+
+      passos.forEach((p, i) => { if (p.matches("button")) p.addEventListener("click", () => mostrar(i + 1)); });
+      document.getElementById("de-novo").addEventListener("click", () => mostrar(0));
+    }
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
